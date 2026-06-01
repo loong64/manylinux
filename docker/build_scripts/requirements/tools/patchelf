@@ -9,5 +9,6 @@ patchelf==0.19.3.0 \
     --hash=sha256:568ede62875dc8e30ee0eb2920da5d39e6aebb43216c48d7362f80384217fee8 \
     --hash=sha256:8a4f106f5d4c3574d6adbf7f2d3733e454a8a8eda4f24660728ff7018a895917 \
     --hash=sha256:ce15b5fa8b0bd897987b003cec3f49a0bce554c7010ccb1462378c4c9e42afd4 \
-    --hash=sha256:e265835bdc6a40ee4bd4d479eaa80f12102c4eca9b0fc6c1c4acf17c2029aa99
+    --hash=sha256:e265835bdc6a40ee4bd4d479eaa80f12102c4eca9b0fc6c1c4acf17c2029aa99 \
+    --hash=sha256:d4c3d20597259e8ea4e656458c07b602f8cfd3625a21e1c181f80a954d00992d
     # via -r .nox/update_python_dependencies/tmp/patchelf.in

@@ -19,5 +19,7 @@ cmake==4.5.1 \
     --hash=sha256:bc7ce2d6518005ee22f4835c837514c16b4d37843c0d847a4d98c34b3cb0cff7 \
     --hash=sha256:bfff7ae4223c8f26c21de6339f094e82d7174f37d42a4e69ff9d5e6a2e86c929 \
     --hash=sha256:c5ea20d2ded16b386afa091342555d52227298a392ff7b5cdef3efefc803ed90 \
-    --hash=sha256:fd34cff601237196e9354adec94db05db73cecb4a0edd6d0574b58361e3b75c5
+    --hash=sha256:fd34cff601237196e9354adec94db05db73cecb4a0edd6d0574b58361e3b75c5 \
+    --hash=sha256:b924141fa752a1bbf7618ee3d2b39f6f9f750f0ea7c928f20bdd83beaa9a9512 \
+    --hash=sha256:6782744319274e65495dac45eb9dcf27b625c8764c06f47fe600df872c1aa8e9
     # via -r .nox/update_python_dependencies/tmp/cmake.in
