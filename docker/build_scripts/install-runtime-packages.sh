@@ -125,12 +125,11 @@ elif [ "${OS_ID_LIKE}" == "rhel" ]; then
 		EPEL=
 	elif [ "${AUDITWHEEL_ARCH}" == "loongarch64" ]; then
 		EPEL=anolis-epao-release
-		curl -fsSLo /etc/yum.repos.d/anolis-crb.repo https://github.com/loong64/container-images/raw/805ba27783e72d199ce5c8d7d75b7e1119b41e0b/Containerfiles/23/anolis-crb.repo
 	fi
 	dnf -y install dnf-plugins-core ${EPEL}
 	if [ "${AUDITWHEEL_POLICY}" == "manylinux_2_28" ]; then
 		dnf config-manager --set-enabled powertools
-	else
+	elif [ "${AUDITWHEEL_ARCH}" != "loongarch64" ]; then
 		dnf config-manager --set-enabled crb
 	fi
 	dnf -y upgrade --nobest
